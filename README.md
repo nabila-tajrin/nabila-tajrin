@@ -34,7 +34,7 @@ Focus: Claim verification • NLI-scored claim-evidence graphs • Faithfulness 
 ![Stats](https://github-readme-stats.vercel.app/api?username=nabilatajrin&show_icons=true&theme=default&hide_border=true&hide_rank=true)
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabilatajrin&layout=compact&theme=default&hide_border=true&hide=c%2B%2B,c,html,css&langs_count=6)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nabilatajrin&theme=github&hide_border=true&area=true)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nabilatajrin&theme=github&hide_border=true&area=true)
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=nabilatajrin&theme=light&no-frame=true&margin-w=12&column=7)
 
