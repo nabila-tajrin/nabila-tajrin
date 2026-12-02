@@ -22,21 +22,21 @@ Focus: Claim verification • NLI-scored claim-evidence graphs • Faithfulness 
 
 ### Featured Projects
 
-- [**NIFTY 100 ETL Platform**](https://github.com/nabilatajrin/nifty100-etl) — Production ETL + Streamlit financial dashboard
-- [**Construction Safety Gear Detection**](https://github.com/nabilatajrin/construction-safety-gears-detection-yolo) — YOLO PPE detection
-- [**Bluestock MF Capstone**](https://github.com/nabilatajrin/bluestock-mf-capstone) — Mutual fund data pipeline
-- [**LangChain Chat with Data**](https://github.com/nabilatajrin/langchain-chat-with-data) — RAG applications
+- [**NIFTY 100 ETL Platform**](https://github.com/nabila-tajrin/nifty100-etl) — Production ETL + Streamlit financial dashboard
+- [**Construction Safety Gear Detection**](https://github.com/nabila-tajrin/construction-safety-gears-detection-yolo) — YOLO PPE detection
+- [**Bluestock MF Capstone**](https://github.com/nabila-tajrin/bluestock-mf-capstone) — Mutual fund data pipeline
+- [**LangChain Chat with Data**](https://github.com/nabila-tajrin/langchain-chat-with-data) — RAG applications
 
 ---
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=nabilatajrin&show_icons=true&theme=default&hide_border=true&hide_rank=true)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabilatajrin&layout=compact&theme=default&hide_border=true&hide=c%2B%2B,c,html,css&langs_count=6)
+![Stats](https://github-readme-stats.vercel.app/api?username=nabila-tajrin&show_icons=true&theme=default&hide_border=true&hide_rank=true)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabila-tajrin&layout=compact&theme=default&hide_border=true&hide=c%2B%2B,c,html,css&langs_count=6)
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nabilatajrin&theme=github&hide_border=true&area=true)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nabila-tajrin&theme=github&hide_border=true&area=true)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=nabilatajrin&theme=light&no-frame=true&margin-w=12&column=7)
+![Trophies](https://github-profile-trophy.vercel.app/?username=nabila-tajrin&theme=light&no-frame=true&margin-w=12&column=7)
 
 </div>
 
