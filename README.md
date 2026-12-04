@@ -18,7 +18,7 @@ Focus: Claim verification · NLI-scored claim-evidence graphs · Faithfulness of
 
 ### Featured Projects
 - [**NIFTY 100 ETL Platform**](https://github.com/nabila-tajrin/nifty100-etl) — Production ETL + Streamlit financial dashboard
-- [**Construction Safety Gear Detection**](https://github.com/nabila-tajrin/construction-safety-gears-detection-yolo) — YOLO PPE detection
+- [**Mutual Fund Analytics**](https://github.com/nabila-tajrin/mutual-fund-analytics) — ETL pipeline, SQLite warehouse & fund performance analysis
 - [**Lost Phone Finder**](https://github.com/nabila-tajrin/lost-phone-finder-android) — Android app to locate a lost phone
 - [**LangChain Chat with Data**](https://github.com/nabila-tajrin/langchain-chat-with-data) — RAG applications
 
